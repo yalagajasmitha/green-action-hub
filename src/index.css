@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-civic-navy: #0f2b46;
+  --color-civic-navy-dark: #091d30;
+  --color-civic-navy-light: #1b3f63;
+  --color-civic-green: #166534;
+  --color-civic-green-dark: #14532d;
+  --color-civic-green-tint: #eef5f0;
+  --color-civic-amber: #92400e;
+  --color-civic-canvas: #f8f9fa;
+  --color-civic-surface: #ffffff;
+  --color-civic-border: #d5dce4;
+  --color-civic-ink: #1e293b;
+  --color-civic-muted: #475569;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-civic-ink);
+    background-color: var(--color-civic-canvas);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  /* Accessible focus ring inspired by USWDS civic focus outlines */
+  :focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

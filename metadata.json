@@ -1,0 +1,6 @@
+{
+  "name": "Green Action Hub",
+  "description": "Official-style civic portal for coordinating neighborhood, park, beach, and campus cleanup drives, managing volunteer rosters, and tracking verified environmental impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
